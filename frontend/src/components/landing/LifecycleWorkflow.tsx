@@ -1,62 +1,62 @@
 import {
-  Search,
-  BookOpen,
+  ShieldAlert,
+  GitBranch,
   RotateCcw,
   FileCode,
-  Eye,
   TerminalSquare,
   RefreshCw,
+  ShieldCheck,
   FileCheck2,
 } from "lucide-react";
 
 const STEPS = [
   {
     number: "01",
-    title: "Map project & locate files",
-    desc: "Inspects workspace topology, locates relevant modules, and indexes project symbols.",
-    icon: Search,
+    title: "Input Guardrails",
+    desc: "Screens incoming prompts for injection and jailbreaks while scanning for high-entropy secrets (> 4.5).",
+    icon: ShieldAlert,
   },
   {
     number: "02",
-    title: "Read context & implementation",
-    desc: "Examines surrounding logic, type definitions, and dependencies before drafting solutions.",
-    icon: BookOpen,
+    title: "Supervisor Routing",
+    desc: "Fast classification routes tasks into DIRECT, CODE_ONLY, RESEARCH_ONLY, or RESEARCH_AND_CODE.",
+    icon: GitBranch,
   },
   {
     number: "03",
-    title: "Reflect on proposed plan",
-    desc: "Scrutinizes the proposed plan. If flawed, redundant, or hallucinated, scraps and re-generates.",
+    title: "Plan Reflection & Dispatch",
+    desc: "Pre-execution plan reflection scrutinizes tool calls and enforces PLAN/ACT permission rules before execution.",
     icon: RotateCcw,
     highlight: true,
   },
   {
     number: "04",
-    title: "Form focused code changes",
-    desc: "Applies precise, minimal diffs using atomic create, write, or replace operations.",
+    title: "Hash-Verified Editing",
+    desc: "Applies atomic code_tool diffs with whole-file SHA-256 checks, checkpoints, and conflict recovery.",
     icon: FileCode,
   },
   {
     number: "05",
-    title: "Re-read modified files",
-    desc: "Reads the file back from disk to ground reasoning on actual file content rather than model memory.",
-    icon: Eye,
-  },
-  {
-    number: "06",
-    title: "Run tests in Docker sandbox",
-    desc: "Executes typechecks, linting, and automated test suites inside an isolated container.",
+    title: "Docker Sandbox Execution",
+    desc: "Runs execute_command in a capability-dropped ubuntu:22.04 container with CPU, RAM, and PID limits.",
     icon: TerminalSquare,
   },
   {
-    number: "07",
-    title: "Inspect failures & iterate",
-    desc: "Diagnoses stack traces, corrects edge cases, and repeats reasoning loop if needed.",
+    number: "06",
+    title: "Verification & Repair",
+    desc: "DebuggingAgent and VerificationRunner run checks with up to 2 bounded repair-and-retest rounds.",
     icon: RefreshCw,
   },
   {
+    number: "07",
+    title: "Output Guardrails",
+    desc: "Validates candidate responses before display to block internal reasoning or secret leaks.",
+    icon: ShieldCheck,
+  },
+  {
     number: "08",
-    title: "Explain changes & verify",
-    desc: "Provides a concise breakdown of modifications made and verification results.",
+    title: "Evaluation & Evidence",
+    desc: "Checks workspace stability, records compact evaluation summaries, and exports redacted evidence bundles.",
     icon: FileCheck2,
   },
 ];
@@ -67,14 +67,14 @@ export function LifecycleWorkflow() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="text-center max-w-3xl mx-auto space-y-3 mb-14">
           <div className="inline-flex items-center gap-2 rounded border border-neutral-800 bg-[#0d0d0d] px-2.5 py-1 font-mono text-[11px] text-neutral-400">
-            <span>Deterministic Workflow</span>
+            <span>Cosmos Execution Pipeline</span>
           </div>
           <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-white">
-            The 8-step autonomous development lifecycle.
+            End-to-end guarded execution pipeline.
           </h2>
           <p className="text-sm text-neutral-400">
-            A single request combines repository inspection, code changes, Git operations, command
-            execution, and containerized verification.
+            From input guardrails and supervisor routing to hash-verified edits, Docker sandboxing,
+            automated verification, and output screening.
           </p>
         </div>
 

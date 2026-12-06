@@ -7,29 +7,31 @@ export function BuiltBySection() {
       <div className="mx-auto max-w-4xl px-4 sm:px-6 text-center space-y-12">
         {/* Built By Statement */}
         <div className="space-y-3">
-          <p className="font-mono text-xs text-neutral-500 uppercase tracking-wider">Independent Development</p>
+          <p className="font-mono text-xs text-neutral-500 uppercase tracking-wider">MIT Open Source</p>
           <h2 className="text-xl sm:text-2xl font-semibold text-neutral-200">
-            Engineered with a focus on simplicity and agency.
+            Engineered with zero hidden provider lock-in.
           </h2>
           <p className="text-sm text-neutral-400 max-w-2xl mx-auto leading-relaxed">
-            REXA is an independent project built by{" "}
+            REXA v3 · COSMOS is built by{" "}
             <a
-              href="https://github.com/subhamoydatta703/REXA-SERVER"
+              href="https://github.com/subhamoydatta703/REXA"
               target="_blank"
               rel="noopener noreferrer"
               className="text-neutral-200 underline decoration-neutral-700 underline-offset-4 hover:text-white hover:decoration-neutral-400 transition-colors"
             >
               Subhamoy Datta
             </a>{" "}
-            with the goal of exploring what a practical, extensible AI development harness can become.
+            under the MIT License — unifying Google, OpenAI, and Anthropic behind a guarded,
+            sandboxed terminal agent harness.
           </p>
         </div>
 
         {/* Final CTA Box */}
         <div className="rounded-lg border border-neutral-800 bg-[#0a0a0a] p-8 sm:p-10 space-y-4">
-          <h3 className="text-2xl font-bold tracking-tight text-white">Ready to try REXA?</h3>
+          <h3 className="text-2xl font-bold tracking-tight text-white">Ready to launch REXA v3 · COSMOS?</h3>
           <p className="text-sm text-neutral-400 max-w-md mx-auto">
-            Create your account and generate a secure token to connect REXA to your terminal.
+            Create your account and generate a secure CLI token to authenticate{" "}
+            <code className="text-neutral-200 bg-neutral-900 px-1.5 py-0.5 rounded">rexa login</code>.
           </p>
           <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">
             <Link

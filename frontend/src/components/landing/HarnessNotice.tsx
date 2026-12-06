@@ -7,10 +7,10 @@ export function HarnessNotice() {
         <div className="flex items-start gap-2.5 text-neutral-300">
           <ShieldAlert className="mt-0.5 h-4 w-4 shrink-0 text-neutral-400" />
           <p className="leading-relaxed">
-            <span className="font-semibold text-neutral-200">Security & Sandboxing:</span> REXA is a
-            general-purpose single-agent development harness. Review tool requests carefully and run
-            commands inside configured Docker containers when working with sensitive repositories or
-            permissions.
+            <span className="font-semibold text-neutral-200">Security &amp; Sandboxing:</span> REXA is an
+            autonomous multi-model agent harness capable of modifying files and executing commands.
+            Review permission prompts carefully and inspect your permission rules and Docker
+            configuration before running REXA against sensitive environments.
           </p>
         </div>
         <div className="flex shrink-0 items-center gap-2 font-mono text-[11px] text-neutral-400">
@@ -18,7 +18,10 @@ export function HarnessNotice() {
             Docker Sandbox
           </span>
           <span className="rounded border border-neutral-800 bg-[#121212] px-2 py-0.5">
-            Bun Runtime
+            Dual Guardrails
+          </span>
+          <span className="rounded border border-neutral-800 bg-[#121212] px-2 py-0.5">
+            Bun &gt;= 1.1
           </span>
         </div>
       </div>

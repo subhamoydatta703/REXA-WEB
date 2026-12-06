@@ -1,6 +1,6 @@
 # REXA Server
 
-The authentication and token management platform for [REXA](https://github.com/subhamoydatta703/REXA-SERVER) — a general-purpose, single-agent development harness. This repository contains the web application that handles user authentication, CLI token generation, and token verification for the REXA CLI.
+The authentication and token management platform for [REXA](https://github.com/subhamoydatta703/REXA) (**REXA v3 · COSMOS**) — an autonomous multi-model terminal agent harness supporting Google, OpenAI, and Anthropic. This repository contains the web application that handles user authentication, CLI token generation, token verification, and cloud memory for the REXA CLI.
 
 ---
 
@@ -26,7 +26,7 @@ The authentication and token management platform for [REXA](https://github.com/s
 
 REXA Server is the authentication backbone for the REXA CLI. It provides:
 
-- A **landing page** that introduces the REXA agent and its capabilities
+- A **landing page** that introduces REXA v3 · COSMOS and its capabilities (multi-provider engine, PLAN/ACT modes, Docker sandbox, and dual guardrails)
 - A **secure dashboard** where authenticated users generate time-limited CLI tokens
 - A **backend API** that issues, hashes, stores, and verifies tokens used by the REXA CLI
 - **Automatic user provisioning** — new Clerk-authenticated users are synced to the local database on first request
@@ -88,8 +88,10 @@ backend/
 │   ├── server.ts                # Server entrypoint
 │   ├── app.ts                   # Express app configuration (CORS, middleware, routes)
 │   ├── config/
-│   │   └── db.ts                # Prisma client initialization with pg adapter
+│   │   ├── ai/ai.ts             # Google GenAI client configuration
+│   │   └── db/db.ts             # Prisma client initialization with pg adapter
 │   ├── controllers/
+│   │   ├── memoryController.ts  # Cloud memory save and semantic search handlers
 │   │   ├── tokenController.ts   # Token generation and verification handlers
 │   │   └── userController.ts    # User retrieval and creation handlers
 │   ├── middlewares/
@@ -97,11 +99,15 @@ backend/
 │   ├── routes/
 │   │   ├── authRoutes.ts        # POST /api/auth/token
 │   │   ├── cliRoutes.ts         # POST /api/cli/verify
+│   │   ├── memoryRoutes.ts      # POST /api/cli/memory, POST /api/cli/memory/search
 │   │   └── userRoutes.ts        # GET  /api/users/me
 │   ├── services/
-│   │   ├── tokenService.ts      # Token generation (SHA-256) and verification
-│   │   └── userService.ts       # User database operations
+│   │   ├── processing/          # Text chunking, embeddings, and batch processing
+│   │   ├── token/tokenService.ts # Token generation (SHA-256) and verification
+│   │   ├── user/userService.ts  # User database operations
+│   │   └── vectors/vectorService.ts # pgvector similarity search and storage
 │   └── utils/
+│       ├── types.ts             # Shared TypeScript interfaces
 │       └── userValidation.ts    # Zod schemas for user input
 ├── package.json
 └── tsconfig.json
@@ -240,9 +246,11 @@ Returns `{ "status": "ok" }` when the backend is running.
 
 ### CLI
 
-| Method | Endpoint             | Auth Required | Description                                    |
-|--------|----------------------|---------------|------------------------------------------------|
-| POST   | `/api/cli/verify`    | Bearer Token  | Verify a CLI token (sent as `Authorization: Bearer <token>`) |
+| Method | Endpoint                  | Auth Required | Description                                    |
+|--------|---------------------------|---------------|------------------------------------------------|
+| POST   | `/api/cli/verify`         | Bearer Token  | Verify a CLI token (sent as `Authorization: Bearer <token>`) |
+| POST   | `/api/cli/memory`         | Bearer Token  | Chunk, embed, and store cross-session memory   |
+| POST   | `/api/cli/memory/search`  | Bearer Token  | Semantic search over stored user memory chunks |
 
 ### Users
 

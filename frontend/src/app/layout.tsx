@@ -20,14 +20,18 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "REXA — General-Purpose Single-Agent Development Harness",
+  title: "REXA v3 · COSMOS — Autonomous Multi-Model Terminal Agent Harness",
   description:
-    "REXA understands a task, gathers context, reflects on its own plan, writes or edits code, runs commands, searches the web, and reports verified results.",
+    "Autonomous Multi-Model Terminal Agent Harness — engineered to understand software tasks, conduct external web research, reflect on tool plans before execution, safely modify codebases with automated verification, execute commands inside an isolated Docker sandbox, and enforce dual-layer safety guardrails.",
   keywords: [
     "REXA",
+    "REXA v3 COSMOS",
+    "rexa-agent",
     "AI Agent",
-    "Development Harness",
-    "Autonomous Coding",
+    "Multi-Model Agent Harness",
+    "Google Gemini",
+    "OpenAI",
+    "Anthropic Claude",
     "Docker Sandbox",
     "Bun Runtime",
     "CLI",
