@@ -1,41 +1,41 @@
-import { Bot, FileSearch, ShieldCheck, Terminal, Cpu, Blocks } from "lucide-react";
+import { Cpu, ShieldCheck, Terminal, CheckCircle2, History, Cloud } from "lucide-react";
 
 const FEATURES = [
   {
-    icon: Bot,
-    title: "Autonomous Agent Core",
+    icon: Cpu,
+    title: "Multi-Model Cosmos Engine",
     description:
-      "REXA reasons about multi-step development goals, maintaining state across a continuous session of up to 60 reasoning steps.",
+      "First-class routing across Google, OpenAI (Responses API), and Anthropic (Messages API) with /model, /provider, and /reasoning switching mid-session.",
   },
   {
     icon: ShieldCheck,
-    title: "Pre-Execution Plan Reflection",
+    title: "Dual Guardrails & Secret Scanner",
     description:
-      "Reflects on proposed execution plans before taking action. Scraps and regenerates flawed or redundant plans before touching files.",
+      "Combines Shannon entropy (> 4.5) and pattern-based secret scanning with provider-backed input and output safety classification.",
   },
   {
     icon: Terminal,
-    title: "Docker Sandbox Execution",
+    title: "Docker Sandbox Isolation",
     description:
-      "Commands, tests, and builds run inside an isolated Docker environment to ensure system security and reproducible results.",
+      "execute_command runs inside a capability-dropped, non-root ubuntu:22.04 container with CPU, RAM, PID, and timeout limits managed by Bun.",
   },
   {
-    icon: FileSearch,
-    title: "Contextual Repository Research",
+    icon: CheckCircle2,
+    title: "Automated Verification & Repair",
     description:
-      "Maps project hierarchies, parses symbols, and retrieves surrounding dependencies to formulate well-grounded solutions.",
+      "Zero-config or rexa.verify.json checks executed by VerificationRunner, with DebuggingAgent running up to 2 bounded repair rounds.",
   },
   {
-    icon: Cpu,
-    title: "Bun Runtime Performance",
+    icon: History,
+    title: "Live Activity, Checkpoints & Eval",
     description:
-      "Powered natively by Bun for lightning-fast module resolution, script execution, and modern TypeScript support.",
+      "Expand live routing with Ctrl+O, inspect /diff or restore with /undo, and export redacted evidence bundles with /evaluation-export.",
   },
   {
-    icon: Blocks,
-    title: "Extensible Capability Architecture",
+    icon: Cloud,
+    title: "Cloud Memory & Cross-Session Auth",
     description:
-      "Designed to grow from a unified harness into specialized domain agents for research, planning, coding, and scheduling.",
+      "Authenticate with rexa login to retain explicit user preferences across sessions via save_memory and search_memory.",
   },
 ];
 
@@ -45,13 +45,14 @@ export function FeaturesGrid() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="text-center max-w-3xl mx-auto space-y-3 mb-14">
           <div className="inline-flex items-center gap-2 rounded border border-neutral-800 bg-[#0d0d0d] px-2.5 py-1 font-mono text-[11px] text-neutral-400">
-            <span>Capabilities</span>
+            <span>Key Capabilities</span>
           </div>
           <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-white">
-            Practical engineering capabilities.
+            Engineered for safe autonomous execution.
           </h2>
           <p className="text-sm text-neutral-400">
-            Engineered as a pragmatic assistant for daily software engineering workflows.
+            Built on Bun with SSRF-safe web retrieval, hash-verified file editing, and OS-native
+            credential storage.
           </p>
         </div>
 

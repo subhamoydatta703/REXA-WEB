@@ -17,9 +17,10 @@ export function CliSection() {
                 Built for the terminal.
               </h2>
               <p className="text-sm text-neutral-400 leading-relaxed">
-                Connect your account to the REXA CLI in seconds. Generate a one-time temporary
-                token from your dashboard and interact with your agent harness directly within your
-                local development environment.
+                Install <code className="text-neutral-200 bg-neutral-900 px-1.5 py-0.5 rounded">rexa-agent</code> globally,
+                generate a one-time authentication token from this console, and link your terminal
+                session with <code className="text-neutral-200 bg-neutral-900 px-1.5 py-0.5 rounded">rexa login</code> for
+                normal startup and cross-session cloud memory.
               </p>
               <div className="pt-2">
                 <Link
@@ -37,24 +38,29 @@ export function CliSection() {
               <div className="rounded border border-neutral-800 bg-[#050505] p-4 font-mono text-xs text-neutral-300 space-y-2.5 shadow-xl">
                 <div className="flex items-center justify-between border-b border-neutral-900 pb-2 text-[11px] text-neutral-500">
                   <span>bash — 80x24</span>
-                  <span>cli authentication</span>
+                  <span>rexa v3 cosmos setup</span>
                 </div>
                 <div className="space-y-1.5 pt-1">
                   <div className="text-neutral-400">
                     <span className="text-neutral-500 select-none">$ </span>
-                    <span className="text-white">rexa login</span>
+                    <span className="text-white">npm install -g rexa-agent</span>
                   </div>
-                  <div className="text-neutral-500 text-[11px]">
-                    Authenticate REXA CLI with your web account.
+                  <div className="text-neutral-400">
+                    <span className="text-neutral-500 select-none">$ </span>
+                    <span className="text-white">rexa login</span>
                   </div>
                   <div className="text-neutral-400">
                     <span className="text-neutral-500 select-none">? </span>
                     <span>Enter CLI token: </span>
                     <span className="text-neutral-500 select-none">••••••••••••••••••••</span>
                   </div>
+                  <div className="text-neutral-400">
+                    <span className="text-neutral-500 select-none">$ </span>
+                    <span className="text-white">rexa config set-provider-key gemini</span>
+                  </div>
                   <div className="text-emerald-400/90 text-[11px] pt-1 flex items-center gap-1.5">
                     <span>✓</span>
-                    <span>Authenticated successfully. Active session linked to Docker sandbox.</span>
+                    <span>Authenticated. Run `rexa` in any project directory to launch.</span>
                   </div>
                 </div>
               </div>

@@ -46,7 +46,7 @@ export default function DashboardPage() {
           </div>
           <p className="text-neutral-400 leading-relaxed text-[11px]">
             Once authenticated via <code className="text-neutral-300 bg-neutral-900 px-1 py-0.5 rounded">rexa login</code>,
-            your terminal CLI can execute sandboxed tasks and inspect repository context.
+            your REXA v3 · COSMOS CLI can run sandboxed tasks and retain cross-session cloud memory.
           </p>
         </div>
       </div>

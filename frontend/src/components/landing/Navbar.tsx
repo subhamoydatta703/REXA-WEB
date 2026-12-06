@@ -16,7 +16,7 @@ export function Navbar() {
           </Link>
           <span className="hidden items-center gap-1.5 rounded-full border border-neutral-800 bg-neutral-900/60 px-2 py-0.5 font-mono text-[11px] text-neutral-400 sm:inline-flex">
             <span className="h-1.5 w-1.5 rounded-full bg-emerald-500/80"></span>
-            agent harness
+            v3 · COSMOS
           </span>
         </div>
 

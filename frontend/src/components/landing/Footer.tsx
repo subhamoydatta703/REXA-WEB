@@ -9,7 +9,7 @@ export function Footer() {
           <RexaLogo size={20} />
           <span className="font-mono font-semibold text-neutral-200">REXA</span>
           <span className="text-neutral-600">—</span>
-          <span>Single-Agent Development Harness</span>
+          <span>v3 · COSMOS Agent Harness</span>
         </div>
 
         <div className="flex items-center gap-5 text-neutral-400">
@@ -20,7 +20,7 @@ export function Footer() {
             Sign Up
           </Link>
           <a
-            href="https://github.com/subhamoydatta703/REXA-SERVER"
+            href="https://github.com/subhamoydatta703/REXA"
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-neutral-200 transition-colors"
@@ -30,7 +30,7 @@ export function Footer() {
         </div>
 
         <div className="text-neutral-600 font-mono text-[11px]">
-          © {new Date().getFullYear()} REXA. All rights reserved.
+          © {new Date().getFullYear()} REXA · MIT License.
         </div>
       </div>
     </footer>
